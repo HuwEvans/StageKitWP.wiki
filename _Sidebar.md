@@ -1,5 +1,5 @@
 - <details open>
-  <summary><a href="Introduction">Introduction</a></summary>
+  <summary><a href="Home">Home</a></summary>
 
   - <a href="About-StageKitWP">About StageKitWP</a>
   - <details>
