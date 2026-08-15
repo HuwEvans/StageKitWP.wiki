@@ -1,4 +1,4 @@
-- <details open>
+<details open>
   <summary><a href="Home">Home</a></summary>
   <a href="About-StageKitWP">About StageKitWP</a>
   <details>
