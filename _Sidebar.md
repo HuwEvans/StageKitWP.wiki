@@ -25,6 +25,10 @@
         - [stagekitwp_testimonials]([stagekitwp_testimonials])
         - [stagekitwp_tickets]([stagekitwp_tickets])
         - [stagekitwp_venues]([stagekitwp_venues])
-    </details>
+      - <a href=Images-Sizes>Images Sizes</a>
+      - <a href=Dark-Theme>Dark Theme</a>
+      </details>
+
   </details>
+
 </details>
