@@ -1,4 +1,4 @@
-# StageKitWP
+# StageKitWP ‐ Ecosystem for managing theatre groups
 This set of plugins and the accompanying theme, are designed to help grow a theatre group and provide simpler ways to present season data.  It was designed specifically for a community theatre group, but could be used to assist any theatre company display information regarding upcoming events and details about the shows that will be performed.
 
 The Core Plugin extended wordpress with the following CPTs.
