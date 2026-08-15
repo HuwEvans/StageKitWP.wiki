@@ -26,7 +26,9 @@
         - [stagekitwp_tickets]([stagekitwp_tickets])
         - [stagekitwp_venues]([stagekitwp_venues])
       - <a href=Images-Sizes>Images Sizes</a>
-      - <a href=Dark-Theme>Dark Theme</a>
+      - <a href=Display-Options>Display Options</a>
+      - <a href=Plugin-Settings>Plugin Settings</a>      
+      - <a href= > </a>
       </details>
 
   </details>
