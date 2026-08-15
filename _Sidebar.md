@@ -1,5 +1,5 @@
 - <details>
-  <summary>[Introduction](Introduction)</summary>
+  <summary><a href="Introduction">Introduction</a></summary>
 
   - [About StageKitWP](About-StageKitWP)
 
