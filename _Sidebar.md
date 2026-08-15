@@ -29,6 +29,7 @@
       - <a href=Display-Options>Display Options</a>
       - <a href=Plugin-Settings>Plugin Settings</a>      
       - <a href= > </a>
+      - <a href=Tips-and-Best-Practices>Tips and Best Practices</a>
       </details>
 
   </details>
