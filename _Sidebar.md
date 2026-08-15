@@ -1,2 +1,2 @@
-[Introduction](Home)
-[About StageKitWP](About StageKitWP)
+# [Introduction](Home)
+## [About StageKitWP](About StageKitWP)
