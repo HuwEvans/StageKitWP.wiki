@@ -28,12 +28,12 @@
       - <a href=Images-Sizes>Images Sizes</a>
       - <a href=Display-Options>Display Options</a>
       - <a href=Plugin-Settings>Plugin Settings</a>      
-<!--      - <a href= > </a>  >
       - <a href=Tips-and-Best-Practices>Tips and Best Practices</a>
       </details>
+  * <details>
+    <summary>StageKitWP Theme</summary>
 
-  </details>
+      - <a href=Summary>Summary</a>
+    </details>
 
-  * StageKitWP Theme
-    - <a href=Summary>Summary</a>
 </details>
