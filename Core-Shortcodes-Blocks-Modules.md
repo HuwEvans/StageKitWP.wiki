@@ -1,6 +1,7 @@
 The Core Plugin currently offers the following ShortCodes/Gutenberg Blocks/Beaver Builder Modules:
 
 | Shortcodes | Gutenberg Blocks	| Beaver Modules |
+| --- | --- | --- |
 | test | columns | table |
 
 - `[stagekitwp_advertisers]`	Advertisers      	Advertisers
