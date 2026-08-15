@@ -3,7 +3,6 @@ The Core Plugin currently offers the following ShortCodes/Gutenberg Blocks/Beave
 | Shortcodes | Gutenberg Blocks	| Beaver Modules |
 | --- | --- | --- |
 | test | columns | table |
-
 |- `[stagekitwp_advertisers]`	|Advertisers      	|Advertisers|
 |- `[stagekitwp_auditions]`	|Auditions       	|Auditions|
 |- `[stagekitwp_awards]`	|Awards	|Awards|
