@@ -2,6 +2,7 @@
   * [About StageKitWP](About-StageKitWP)
 <summary>
   * [Core Shortcodes Blocks Modules](Core-Shortcodes-Blocks-Modules)
+</summary>
 <details>
   * [stagekitwp_advertisers]([stagekitwp_advertisers])
   * [stagekitwp_auditions]([stagekitwp_auditions])
@@ -21,4 +22,4 @@
   * [stagekitwp_tickets]([stagekitwp_tickets])
   * [stagekitwp_venues]([stagekitwp_venues])
 </details>
-</summary>
+
