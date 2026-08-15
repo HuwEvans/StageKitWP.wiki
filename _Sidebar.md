@@ -1,8 +1,7 @@
-- <details>
+- <details open>
   <summary><a href="Introduction">Introduction</a></summary>
 
-  - [About StageKitWP](About-StageKitWP)
-
+  - <a href="About-StageKitWP">About StageKitWP</a>
   - <details>
     <summary> 
       <a href="Core-Shortcodes-Blocks-Modules">Core Shortcodes Blocks Modules</a>
