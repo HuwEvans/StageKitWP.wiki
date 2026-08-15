@@ -1,28 +1,29 @@
-* <details>
-  <summary>[Introduction](Introduction)<summary>
-  * <details>
-    <summary>[About StageKitWP](About-StageKitWP)</summary> 
-    </details>
+- <details>
+  <summary>[Introduction](Introduction)</summary>
 
-  * <details>
-    <summary>[Core Shortcodes Blocks Modules](Core-Shortcodes-Blocks-Modules)</summary>
-    * [stagekitwp_advertisers]([stagekitwp_advertisers])
-    * [stagekitwp_auditions]([stagekitwp_auditions])
-    * [stagekitwp_awards]([stagekitwp_awards])
-    * [stagekitwp_board_members]([stagekitwp_board_members])
-    * [stagekitwp_contributors]([stagekitwp_contributors])
-    * [stagekitwp_landingpage]([stagekitwp_landingpage])
-    * [stagekitwp_past_shows]([stagekitwp_past_shows])
-    * [stagekitwp_programs]([stagekitwp_programs])
-    * [stagekitwp_season_shows]([stagekitwp_season_shows])
-    * [stagekitwp_seasons]([stagekitwp_seasons])
-    * [stagekitwp_show_cast]([stagekitwp_show_cast])
-    * [stagekitwp_shows]([stagekitwp_shows])
-    * [stagekitwp_sponsor_slider]([stagekitwp_sponsor_slider])
-    * [stagekitwp_sponsors]([stagekitwp_sponsors])
-    * [stagekitwp_testimonials]([stagekitwp_testimonials])
-    * [stagekitwp_tickets]([stagekitwp_tickets])
-    * [stagekitwp_venues]([stagekitwp_venues])
+  - [About StageKitWP](About-StageKitWP)
 
+  - <details>
+    <summary> 
+      <a href="Core-Shortcodes-Blocks-Modules">Core Shortcodes Blocks Modules</a>
+    </summary>
+
+    - [stagekitwp_advertisers]([stagekitwp_advertisers])
+    - [stagekitwp_auditions]([stagekitwp_auditions])
+    - [stagekitwp_awards]([stagekitwp_awards])
+    - [stagekitwp_board_members]([stagekitwp_board_members])
+    - [stagekitwp_contributors]([stagekitwp_contributors])
+    - [stagekitwp_landingpage]([stagekitwp_landingpage])
+    - [stagekitwp_past_shows]([stagekitwp_past_shows])
+    - [stagekitwp_programs]([stagekitwp_programs])
+    - [stagekitwp_season_shows]([stagekitwp_season_shows])
+    - [stagekitwp_seasons]([stagekitwp_seasons])
+    - [stagekitwp_show_cast]([stagekitwp_show_cast])
+    - [stagekitwp_shows]([stagekitwp_shows])
+    - [stagekitwp_sponsor_slider]([stagekitwp_sponsor_slider])
+    - [stagekitwp_sponsors]([stagekitwp_sponsors])
+    - [stagekitwp_testimonials]([stagekitwp_testimonials])
+    - [stagekitwp_tickets]([stagekitwp_tickets])
+    - [stagekitwp_venues]([stagekitwp_venues])
   </details>
 </details>
