@@ -1,2 +1,3 @@
 * [Introduction](Home)
   * [About StageKitWP](About-StageKitWP)
+  * [Core Shortcodes Blocks Modules](Core Shortcodes Blocks Modules)
