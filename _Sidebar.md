@@ -54,6 +54,11 @@
     <summary>Sync Plugin</summary>
     </details>
   * <details> 
+    <summary>Media Links Plugin</summary>
+
+    * <a href=Introduction-to-Media-Links>Introduction</a>
+    </details>
+  * <details> 
     <summary>Payments Plugin</summary>
 
     * <a href=Introduction-to-Payments>Introduction</a>
