@@ -1,4 +1,10 @@
-StageKitWP Theme
+<img src="https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon-150-150.svg" alt="Left aligned Logo" align="left" width="150" height="150" hspace="10">
+<br>
+
+### StageKitWP Theme
+
+<br clear="left" />
+<br>
 
 Description: This provides a front end view for managing the core data, and provides some key elements for the front page.  It also provides a light/dark toggle and integration of the site state into the stagekitwp Theatre Manager ecosystem.  The front page elements include:
 	Hero Banner
