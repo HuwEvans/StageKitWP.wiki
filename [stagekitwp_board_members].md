@@ -1,3 +1,10 @@
+<img src="https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon-150-150.svg" alt="Left aligned Logo" align="left" width="150" height="150" hspace="10">
+<br>
+
+#### 
+
+<br clear="left" />
+<br>
 Purpose: Display board members sorted by role priority (President, Vice-President, Treasurer, Secretary, then alphabetically by position). Fully integrated with Display Options colour pickers and the StageKitWP Theme dark/light mode toggle.
 
 Parameters:
