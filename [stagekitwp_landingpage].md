@@ -1,3 +1,10 @@
+<img src="https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon-150-150.svg" alt="Left aligned Logo" align="left" width="150" height="150" hspace="10">
+<br>
+
+#### 
+
+<br clear="left" />
+<br>
 Purpose: Renders a rich per-show landing page directly at each Show’s URL (e.g. /show/the-cottage/). Four layouts cover every use-case from a clean poster card to a full cinematic hero. Every aspect — typography, colours, alignment, font, and field list — is configurable via shortcode attributes, per-show meta, or Display Options globals.
 
 Front-end Display routing: When the Show Front-end Display meta box is set to Landing Page for a show, visiting that show’s CPT permalink automatically renders [stagekitwp_landingpage] with the correct show ID. No shortcode on the page is required.
