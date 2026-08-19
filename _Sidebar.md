@@ -37,22 +37,29 @@
     </details>
   * <details> 
     <summary>Blocks Plugin</summary>
+
+      - <a href=Block-Summary>Summary</a>
     </details>
   * <details> 
     <summary>Import Export Plugin</summary>
-    </details>
+
+      - <a href=Import-Summary>Summary</a>    </details>
   * <details> 
     <summary>Search Optimizer Plugin</summary>
-    </details>
+
+      - <a href=SEO-Summary>Summary</a>    </details>
   * <details> 
     <summary>Members Plugin</summary>
-    </details>
+
+      - <a href=Members-Summary>Summary</a>    </details>
   * <details> 
     <summary>Reading Circle Library Plugin</summary>
-    </details>
+
+      - <a href=RCL-Summary>Summary</a>    </details>
   * <details> 
     <summary>Sync Plugin</summary>
-    </details>
+
+      - <a href=Sync-Summary>Summary</a>    </details>
   * <details> 
     <summary>Media Links Plugin</summary>
 
