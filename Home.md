@@ -5,13 +5,13 @@ The ecosystem consists of the:
 
 **StageKitWP Core Plugin:** which adds the main CPTs to extend Wordpress to Support theatre comapnay management,  The CPTs are designed to simplify how data is captured, and provide a consist method of display this data accross the website.
 
-**StageKitWP Theme: ** Provide an integrated theme that ustilizes data from the Core CPT to Generate a comprehensive Home page for marketing of performances.  It also adds a light/dark theme switcher options that can be used.
+**StageKitWP Theme:**  Provide an integrated theme that ustilizes data from the Core CPT to Generate a comprehensive Home page for marketing of performances.  It also adds a light/dark theme switcher options that can be used.
 
 **StageKitWP Blocks plugin:**  This will add some StageKitWP specific blocks.  They will be designed specifically to be used in conjunction with the Dark/Light Mode switcher.
 
 **StageKitWP Import-Export Plugin:**  This plugin is used to import and export the components of the stagekitwp Theatre Manager ecosystem so that it can be reused on other sites, or so that it simplifies moving to a new site.  It can also import new data in bulk to reduce setup times for new sites.
 
-**StageKitWP Search Optimization Plugin: ** This simplifies the tasks of adding SEO to pages.  It will automatically update the appropriate sections on a page.
+**StageKitWP Search Optimization Plugin:**  This simplifies the tasks of adding SEO to pages.  It will automatically update the appropriate sections on a page.
 
 **StageKitWP Members Plugin (in development):** This adds member management functions to the website. 
 
