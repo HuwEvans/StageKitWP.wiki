@@ -1,3 +1,10 @@
+<img src="https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon-150-150.svg" alt="Left aligned Logo" align="left" width="150" height="150" hspace="10">
+<br>
+
+#### 
+
+<br clear="left" />
+<br>
 Purpose: Display sponsors grouped by level (grid) or as an auto-scrolling logo carousel (slider). The former [stagekitwp_sponsor_slider] shortcode is now layout="slider" on this shortcode; the old tag still works as an alias. Grid mode now supports Diamond as the top tier, optional tier-label overrides, optional header hiding, and optional logo sizing.
 
 Parameters:
