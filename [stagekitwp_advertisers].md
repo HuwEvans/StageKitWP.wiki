@@ -1,4 +1,10 @@
-[stagekitwp_advertisers]
+<img src="https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon-150-150.svg" alt="Left aligned Logo" align="left" width="150" height="150" hspace="10">
+<br>
+
+#### [stagekitwp_advertisers] 
+
+<br clear="left" />
+<br>
 
 This CPT allows for entering advertisers that have paid the group to help prmot there business.  It will keep 
 track of the name, logo, banner and website of each advertiser.  There is also a flag to designate an advertiser
