@@ -1,3 +1,10 @@
+<img src="https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon-150-150.svg" alt="Left aligned Logo" align="left" width="150" height="150" hspace="10">
+<br>
+
+#### Display Options 
+
+<br clear="left" />
+<br>
 Access via StageKitWP → Display Options. Twelve independent tabs — one per shortcode group:
 
     Board Members — used by [stagekitwp_board_members]. Extra: Grid Columns, Grid Photo Size
