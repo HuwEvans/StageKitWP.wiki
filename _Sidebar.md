@@ -48,18 +48,22 @@
     <summary>Search Optimizer Plugin</summary>
 
       - <a href=SEO-Summary>Summary</a>    </details>
+    </details>
   * <details> 
     <summary>Members Plugin</summary>
 
       - <a href=Members-Summary>Summary</a>    </details>
+    </details>
   * <details> 
     <summary>Reading Circle Library Plugin</summary>
 
       - <a href=RCL-Summary>Summary</a>    </details>
+    </details>
   * <details> 
     <summary>Sync Plugin</summary>
 
       - <a href=Sync-Summary>Summary</a>    </details>
+    </details>
   * <details> 
     <summary>Media Links Plugin</summary>
 
