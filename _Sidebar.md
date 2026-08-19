@@ -35,5 +35,27 @@
 
       - <a href=Summary>Summary</a>
     </details>
+  * <details> 
+    <summary>Blocks Plugin</summary>
+    </details>
+  * <details> 
+    <summary>Import Export Plugin</summary>
+    </details>
+  * <details> 
+    <summary>Search Optimizer Plugin</summary>
+    </details>
+  * <details> 
+    <summary>Members Plugin</summary>
+    </details>
+  * <details> 
+    <summary>Reading Circle Library Plugin</summary>
+    </details>
+  * <details> 
+    <summary>Sync Plugin</summary>
+    </details>
+  * <details> 
+    <summary>Payments Plugin</summary>
+    </details>
+
 
 </details>
