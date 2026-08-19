@@ -1,3 +1,4 @@
+![alt](https://mptg.info/wp-content/uploads/2026/08/stagekitwp-icon.svg)
 The Core Plugin currently offers the following ShortCodes/Gutenberg Blocks/Beaver Builder Modules:
 
 | Shortcodes | Gutenberg Blocks	| Beaver Modules |
