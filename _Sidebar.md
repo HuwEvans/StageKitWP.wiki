@@ -55,6 +55,8 @@
     </details>
   * <details> 
     <summary>Payments Plugin</summary>
+
+    * <a href=Introduction-to-Payments>Introduction</a>
     </details>
 
 
