@@ -11,9 +11,13 @@ $$\color{red}{This\ plugin\ is\ currently\ only\ on\ a\ roadmap\ and\ has\ not\ 
 Description:  This plugin will allow connecting external media sites to present media (photos, videos) in the site
 Features:
 	Integration of Google Photos
-	Integration of Amazon Photos
-	Integration of Microsoft Eco System
+	Integration of Microsoft Eco System (roadmap)
 	Integration of Youtube
 	Integration of Vimeo
-	Integration of PhotoBucket?
-	Integration of PicDrop?
+        Integration of Pexels
+        Integration of Unsplash
+        Integration of DropBox
+        Integration of Google Drive
+        Integration of Flickr
+
+Shortcode:  skwpm_gallery
