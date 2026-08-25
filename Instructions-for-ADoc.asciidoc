@@ -1,0 +1,12 @@
+= Top of page
+
+== Subsection on page
+This is a subsection
+
+=== This is a tertiay one
+Another subsecitions
+
+== Up a level
+
+= New mian section
+This is a new main section
