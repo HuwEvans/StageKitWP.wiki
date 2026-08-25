@@ -47,7 +47,8 @@
   * <details> 
     <summary>Import Export Plugin</summary>
 
-      - <a href=Import-Summary>Summary</a>    
+      - <a href=Import-Summary>Summary</a>  
+      - <a href=Import-Export-Instructions>Instructions</a>  
   * <details> 
     <summary>Search Optimizer Plugin</summary>
 
