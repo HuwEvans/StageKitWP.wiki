@@ -39,6 +39,10 @@
     <summary>Blocks Plugin</summary>
 
       - <a href=Block-Summary>Summary</a>
+      - <a href=Tab-Block>Tabs</a>
+      - <a href=Dark-Image-Block>Dark Image</a>
+      - <a href=Post-Carousel-Block>Post Carousel</a>
+      - <a href=Bookshelf-Block>BookShelf</a>
     </details>
   * <details> 
     <summary>Import Export Plugin</summary>
