@@ -68,10 +68,9 @@
     <summary>Media Links Plugin</summary>
 
     * <a href=Introduction-to-Media-Links>Introduction</a>
+    * <a href=shortcode-media>Gallery Shortcode</a>
     </details>
-    <details>
-       * <a href=shortcode-media>Gallery Shortcode</a>
-    </details>
+
   * <details> 
     <summary>Payments Plugin</summary>
 
