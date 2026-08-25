@@ -71,6 +71,7 @@
     </details>
     <details>
        * <a href=shortcode-media>Gallery Shortcode</a>
+    </details>
   * <details> 
     <summary>Payments Plugin</summary>
 
