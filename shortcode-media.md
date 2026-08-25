@@ -15,5 +15,5 @@ layout:
 * mosaic
 * masonry (roadmap)
 
-id:  Id of gallery to display
+id:  Id of gallery to display<br>
 columns:  number of columns to display in the gallery 1-6
