@@ -1,2 +1,5 @@
+= Document Title
+Doc Writer <doc.writer@email.org>
 :toc:
-include::Block-Summary.md[]
+
+include::.adoc[]
